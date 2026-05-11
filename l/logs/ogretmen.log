@@ -1,0 +1,128 @@
+2026-05-09 18:26:15 [ÖÐRETMEN] ============================================================
+Öðretmen baþladý.
+2026-05-09 18:26:15 [ÖÐRETMEN] Geri bildirim: 3 iþlem
+2026-05-09 18:26:15 [ÖÐRETMEN] Min 20 iþlem gerekli (þu an 3), atlanýyor.
+2026-05-09 18:26:43 [ÖÐRETMEN] ============================================================
+Öðretmen baþladý.
+2026-05-09 18:26:43 [ÖÐRETMEN] Geri bildirim: 57 iþlem
+2026-05-09 18:26:44 [ÖÐRETMEN] Yeniden eðitim baþlýyor...
+2026-05-09 18:31:59 [ÖÐRETMEN] Öðretmen tamamlandý.
+2026-05-09 20:17:43 [ÖÐRETMEN] ============================================================
+Öðretmen baþladý.
+2026-05-09 20:17:43 [ÖÐRETMEN] Geri bildirim: 66 iþlem
+2026-05-09 20:17:44 [ÖÐRETMEN] Yeniden eðitim baþlýyor...
+2026-05-10 21:07:17 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-10 21:07:17 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-10 21:07:17 [OGRETMEN] Gercek islem sayisi: 161
+2026-05-10 21:07:17 [OGRETMEN] Kazanan: 77, Kaybeden: 84
+2026-05-10 21:07:18 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-10 21:08:40 [OGRETMEN]   107 sembol verisi çekildi.
+2026-05-10 21:08:43 [OGRETMEN] Egitim verisi: 161 ornek
+2026-05-10 21:08:43 [OGRETMEN] Eski model skoru: 0.422
+2026-05-10 21:08:44 [OGRETMEN] Yeni model skoru: 1.000
+2026-05-10 21:11:14 [OGRETMEN] Model guncellendi! 0.422 -> 1.000
+2026-05-11 00:17:43 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-11 00:17:43 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-11 00:17:43 [OGRETMEN] Gercek islem sayisi: 193
+2026-05-11 00:17:43 [OGRETMEN] Kazanan: 95, Kaybeden: 98
+2026-05-11 00:17:44 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-11 00:19:32 [OGRETMEN]   129 sembol verisi çekildi.
+2026-05-11 00:19:34 [OGRETMEN] Egitim verisi: 193 ornek
+2026-05-11 00:19:44 [OGRETMEN] Eski model skoru: 0.953
+2026-05-11 00:19:44 [OGRETMEN] Yeni model skoru: 1.000
+2026-05-11 00:21:54 [OGRETMEN] Model guncellendi! 0.953 -> 1.000
+2026-05-11 08:48:21 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-11 08:48:21 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-11 08:48:21 [OGRETMEN] Gercek islem sayisi: 217
+2026-05-11 08:48:21 [OGRETMEN] Kazanan: 108, Kaybeden: 109
+2026-05-11 08:48:22 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-11 08:50:48 [OGRETMEN]   142 sembol verisi çekildi.
+2026-05-11 08:50:52 [OGRETMEN] Egitim verisi: 217 ornek
+2026-05-11 08:51:03 [OGRETMEN] Eski model skoru: 0.972
+2026-05-11 08:51:04 [OGRETMEN] Yeni model skoru: 1.000
+2026-05-11 08:54:03 [OGRETMEN] Model guncellendi! 0.972 -> 1.000
+2026-05-11 08:58:44 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-11 08:58:44 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-11 08:58:44 [OGRETMEN] Gercek islem sayisi: 218
+2026-05-11 08:58:44 [OGRETMEN] Kazanan: 109, Kaybeden: 109
+2026-05-11 08:58:44 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-11 09:01:14 [OGRETMEN]   143 sembol verisi çekildi.
+2026-05-11 09:01:19 [OGRETMEN] Egitim verisi: 218 ornek
+2026-05-11 09:01:32 [OGRETMEN] Eski model skoru: 0.995
+2026-05-11 09:01:32 [OGRETMEN] Yeni model skoru: 1.000
+2026-05-11 09:04:30 [OGRETMEN] Model guncellendi! 0.995 -> 1.000
+2026-05-11 11:07:23 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-11 11:07:23 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-11 11:07:23 [OGRETMEN] Gercek islem sayisi: 230
+2026-05-11 11:07:23 [OGRETMEN] Kazanan: 113, Kaybeden: 117
+2026-05-11 11:07:24 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-11 11:09:34 [OGRETMEN]   153 sembol verisi çekildi.
+2026-05-11 11:09:37 [OGRETMEN] Egitim verisi: 230 ornek
+2026-05-11 11:09:39 [OGRETMEN] Eski model skoru: 0.983
+2026-05-11 11:09:39 [OGRETMEN] Yeni model skoru: 1.000
+2026-05-11 11:11:47 [OGRETMEN] Model guncellendi! 0.983 -> 1.000
+2026-05-11 11:31:41 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-11 11:31:41 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-11 11:31:41 [OGRETMEN] Gercek islem sayisi: 233
+2026-05-11 11:31:41 [OGRETMEN] Kazanan: 114, Kaybeden: 119
+2026-05-11 11:31:42 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-11 11:33:43 [OGRETMEN]   154 sembol verisi çekildi.
+2026-05-11 11:33:46 [OGRETMEN] Egitim verisi: 233 ornek
+2026-05-11 11:33:47 [OGRETMEN] \U0001f4e6 Eðitim: 186 | Test: 47 örnek
+2026-05-11 11:33:47 [OGRETMEN] \U0001f4c9 Eski model (TEST) skoru: 0.979
+2026-05-11 11:33:47 [OGRETMEN] 
+\U0001f332 XGBoost gerçek iþlemlerle eðitiliyor...
+2026-05-11 11:33:47 [OGRETMEN] \U0001f4c8 Yeni model (TEST) skoru: 0.660
+2026-05-11 11:33:47 [OGRETMEN] \u26a0\ufe0f Yeni model daha kötü (0.660 < 0.979×0.92). Ýptal.
+2026-05-11 11:35:27 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-11 11:35:27 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-11 11:35:27 [OGRETMEN] Gercek islem sayisi: 234
+2026-05-11 11:35:27 [OGRETMEN] Kazanan: 114, Kaybeden: 120
+2026-05-11 11:35:28 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-11 11:37:42 [OGRETMEN]   154 sembol verisi çekildi.
+2026-05-11 11:37:45 [OGRETMEN] Egitim verisi: 234 ornek
+2026-05-11 11:37:46 [OGRETMEN] \U0001f4e6 Eðitim: 187 | Test: 47 örnek
+2026-05-11 11:37:46 [OGRETMEN] \U0001f4c9 Eski model (TEST) skoru: 0.979
+2026-05-11 11:37:46 [OGRETMEN] 
+\U0001f332 XGBoost gerçek iþlemlerle eðitiliyor...
+2026-05-11 11:37:46 [OGRETMEN] \U0001f4c8 Yeni model (TEST) skoru: 0.681
+2026-05-11 11:37:46 [OGRETMEN] \u26a0\ufe0f Yeni model daha kötü (0.681 < 0.979×0.92). Ýptal.
+2026-05-11 11:38:37 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-11 11:38:37 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-11 11:38:37 [OGRETMEN] Gercek islem sayisi: 234
+2026-05-11 11:38:37 [OGRETMEN] Kazanan: 114, Kaybeden: 120
+2026-05-11 11:38:38 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-11 11:40:52 [OGRETMEN]   154 sembol verisi çekildi.
+2026-05-11 11:40:55 [OGRETMEN] Egitim verisi: 234 ornek
+2026-05-11 11:40:55 [OGRETMEN] \U0001f4e6 Eðitim: 187 | Test: 47 örnek
+2026-05-11 11:40:55 [OGRETMEN] \U0001f4c9 Eski model (TEST) skoru: 0.000
+2026-05-11 11:40:55 [OGRETMEN] 
+\U0001f332 XGBoost gerçek iþlemlerle eðitiliyor...
+2026-05-11 11:40:56 [OGRETMEN] \U0001f4c8 Yeni model (TEST) skoru: 0.681
+2026-05-11 11:40:56 [OGRETMEN] \u2705 Yeni XGBoost modeli kaydedildi.
+2026-05-11 11:40:56 [OGRETMEN] 
+\U0001f9e0 LSTM piyasa verisiyle güncelleniyor...
+2026-05-11 11:43:03 [OGRETMEN] \u2705 LSTM güncellendi.
+2026-05-11 11:43:03 [OGRETMEN] Model guncellendi! TEST Skoru: 0.000 -> 0.681
+2026-05-11 13:56:53 [OGRETMEN] ============================================================
+Ogretmen v3 basladi.
+2026-05-11 13:56:53 [OGRETMEN] CSV yolu: C:\Users\ahmet\Desktop\l\data\ai_models\trade_feedback.csv
+2026-05-11 13:56:53 [OGRETMEN] Gercek islem sayisi: 245
+2026-05-11 13:56:53 [OGRETMEN] Kazanan: 119, Kaybeden: 126
+2026-05-11 13:56:54 [OGRETMEN] Egitim verisi hazirlaniyor...
+2026-05-11 13:59:09 [OGRETMEN]   158 sembol verisi çekildi.
+2026-05-11 13:59:12 [OGRETMEN] Egitim verisi: 245 ornek
+2026-05-11 13:59:14 [OGRETMEN] \U0001f4e6 Eðitim: 196 | Test: 49 örnek
+2026-05-11 13:59:14 [OGRETMEN] \U0001f4c9 Eski model (TEST) skoru: 0.755
+2026-05-11 13:59:14 [OGRETMEN] 
+\U0001f332 XGBoost gerçek iþlemlerle eðitiliyor...
+2026-05-11 13:59:14 [OGRETMEN] \U0001f4c8 Yeni model (TEST) skoru: 0.694
+2026-05-11 13:59:14 [OGRETMEN] \u26a0\ufe0f Yeni model daha kötü (0.694 < 0.755×0.92). Ýptal.

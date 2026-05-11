@@ -1,0 +1,12 @@
+{
+  "son_guncelleme": "2026-05-11T11:43:03.725192",
+  "ogrenme_turu": "GERCEK_ISLEMLER",
+  "islem_sayisi": 234,
+  "egitim_ornekleri": 187,
+  "test_ornekleri": 47,
+  "kazanan": 114,
+  "kaybeden": 120,
+  "eski_skor_test": 0.0,
+  "yeni_skor_test": 0.6809,
+  "kazanc_orani_pct": 48.7
+}
